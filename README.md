@@ -2,8 +2,10 @@
 
 Start a live call with a realistic 3D Selvia AI avatar from Python, talk to it in your browser, then give it a tool so it can look things up in your own systems mid-conversation.
 
-<!-- Demo GIF or screenshot goes here, for example: ![A Selvia AI avatar talking with a visitor](docs/demo.gif) -->
-<!-- 60-second demo video link goes here -->
+<!-- Short demo clip can go here: on GitHub, edit this README and drag in a 20-30 second MP4. -->
+[![Watch a Selvia AI avatar guide a visitor around a website](https://img.youtube.com/vi/wt56vGtWegA/hqdefault.jpg)](https://www.youtube.com/watch?v=wt56vGtWegA)
+
+*Watch the full demo on YouTube: a Selvia AI avatar guiding a visitor around a website.*
 
 ## Run it in 30 seconds
 
